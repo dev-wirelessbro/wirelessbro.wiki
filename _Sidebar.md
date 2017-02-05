@@ -1,3 +1,3 @@
 **test**
 * [[test Page]]
-  * [[test Page 1]]
+  * [[test page 1]]
